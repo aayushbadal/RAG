@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+groq
+fastembed
+qdrant-client
+pymongo[srv]
+redis
+pymupdf
+email-validator
+python-dotenv
+pytest
+httpx
