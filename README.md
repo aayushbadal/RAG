@@ -5,7 +5,8 @@
 - Backend programming (Main Language)
 
   2.FastAPI
-  -REST API development (For API Connection)
+
+- REST API development (For API Connection)
 
   3.Groq
 
@@ -24,7 +25,8 @@
 - Document metadata and interview bookings
 
   7.Redis
-  -Conversational memory
+
+- Conversational memory
 
   8.PyMuPDF
 
