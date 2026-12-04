@@ -15,10 +15,13 @@ class Settings(BaseSettings):
     REDIS_URL: str = ""
 
     MONGODB_URI: str = ""
-    MONGODB_DATABASE: str = "rag-palmmind"
+    MONGODB_DATABASE: str = "RAG"
 
     EMBEDDING_MODEL: str = "intfloat/multilingual-e5-small"
     EMBEDDING_DIMENSION: int = 384
+
+    EMBEDDING_QUERY_PREFIX: str = ""
+    EMBEDDING_PASSAGE_PREFIX: str = ""
 
     CHUNK_SIZE: int = 1000
     CHUNK_OVERLAP: int = 200
